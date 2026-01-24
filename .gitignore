@@ -1,0 +1,7 @@
+# Ignore environment files and IDE configurations
+.env
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
